@@ -1,0 +1,33 @@
+{
+    "Label": "5XXError",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 0.48,
+            "Sum": 12.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T19:24:00+03:00",
+            "Average": 0.74,
+            "Sum": 37.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:04:00+03:00",
+            "Average": 0.0,
+            "Sum": 0.0,
+            "Maximum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 0.8773333333333333,
+            "Sum": 329.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        }
+    ]
+}

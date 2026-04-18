@@ -1,0 +1,25 @@
+{
+    "Label": "Invocations",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T20:02:00+03:00",
+            "Sum": 45.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:05:00+03:00",
+            "Sum": 13.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T19:23:00+03:00",
+            "Sum": 13.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Sum": 2.0,
+            "Unit": "Count"
+        }
+    ]
+}

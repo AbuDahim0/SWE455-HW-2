@@ -1,0 +1,40 @@
+{
+    "Label": "Invocations",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T20:02:00+03:00",
+            "Average": 1.0,
+            "Sum": 25.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:05:00+03:00",
+            "Average": 1.0,
+            "Sum": 10.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 1.0,
+            "Sum": 3.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T19:23:00+03:00",
+            "Average": 1.0,
+            "Sum": 13.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 1.0,
+            "Sum": 22.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        }
+    ]
+}

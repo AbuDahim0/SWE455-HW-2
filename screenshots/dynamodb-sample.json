@@ -1,0 +1,108 @@
+{
+    "Items": [
+        {
+            "completed_at": {
+                "S": "2026-04-18T17:03:23.947714+00:00"
+            },
+            "pi_estimate": {
+                "N": "3.1407732"
+            },
+            "duration_seconds": {
+                "N": "7.478"
+            },
+            "total_points": {
+                "N": "10000000"
+            },
+            "job_id": {
+                "S": "52b152a9-04e7-4fee-91b4-e0ecff1c6ac0"
+            },
+            "submitted_at": {
+                "S": "2026-04-18T17:03:00.742739+00:00"
+            }
+        },
+        {
+            "completed_at": {
+                "S": "2026-04-18T17:03:15.662198+00:00"
+            },
+            "pi_estimate": {
+                "N": "3.141912"
+            },
+            "duration_seconds": {
+                "N": "7.4394"
+            },
+            "total_points": {
+                "N": "10000000"
+            },
+            "job_id": {
+                "S": "2a8a7b61-a731-46c0-b6fd-e5122e8ae4a9"
+            },
+            "submitted_at": {
+                "S": "2026-04-18T17:03:00.736433+00:00"
+            }
+        },
+        {
+            "completed_at": {
+                "S": "2026-04-18T17:03:23.658112+00:00"
+            },
+            "pi_estimate": {
+                "N": "3.1419616"
+            },
+            "duration_seconds": {
+                "N": "7.1779"
+            },
+            "total_points": {
+                "N": "10000000"
+            },
+            "job_id": {
+                "S": "26b10eb7-c4a0-4bc4-b0bb-02aca4dbaf90"
+            },
+            "submitted_at": {
+                "S": "2026-04-18T17:03:00.703906+00:00"
+            }
+        },
+        {
+            "completed_at": {
+                "S": "2026-04-18T17:03:00.136213+00:00"
+            },
+            "pi_estimate": {
+                "N": "3.1418552"
+            },
+            "duration_seconds": {
+                "N": "7.4356"
+            },
+            "total_points": {
+                "N": "10000000"
+            },
+            "job_id": {
+                "S": "e5a0c777-db82-4ff1-a842-045f799f0402"
+            },
+            "submitted_at": {
+                "S": "2026-04-18T17:02:52.473881+00:00"
+            }
+        },
+        {
+            "completed_at": {
+                "S": "2026-04-18T17:06:02.270317+00:00"
+            },
+            "pi_estimate": {
+                "N": "3.1425964"
+            },
+            "duration_seconds": {
+                "N": "7.5101"
+            },
+            "total_points": {
+                "N": "10000000"
+            },
+            "job_id": {
+                "S": "26aeb8c8-af73-4fd1-af82-2a16597a36a0"
+            },
+            "submitted_at": {
+                "S": "2026-04-18T17:05:54.478845+00:00"
+            }
+        }
+    ],
+    "Count": 50,
+    "ScannedCount": 50,
+    "ConsumedCapacity": null,
+    "NextToken": "eyJFeGNsdXNpdmVTdGFydEtleSI6IG51bGwsICJib3RvX3RydW5jYXRlX2Ftb3VudCI6IDV9"
+}

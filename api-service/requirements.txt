@@ -1,0 +1,2 @@
+# boto3 is preinstalled in the public.ecr.aws/lambda/python:3.12 base image.
+# File intentionally empty — kept so Docker layer caching stays deterministic.

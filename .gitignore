@@ -1,0 +1,19 @@
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tfplan
+.DS_Store
+__pycache__/
+*.pyc
+
+# Course material — not ours to publish
+hw_2.pdf
+
+# PDF build intermediate (the final PDF is kept)
+HW2_submission.html
+
+# Claude Code local state
+.claude/
+

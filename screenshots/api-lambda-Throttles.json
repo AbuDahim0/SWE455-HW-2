@@ -1,0 +1,40 @@
+{
+    "Label": "Throttles",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T20:02:00+03:00",
+            "Average": 0.9206349206349206,
+            "Sum": 290.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:05:00+03:00",
+            "Average": 0.47368421052631576,
+            "Sum": 9.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 0.5,
+            "Sum": 3.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T19:23:00+03:00",
+            "Average": 0.74,
+            "Sum": 37.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 0.639344262295082,
+            "Sum": 39.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        }
+    ]
+}

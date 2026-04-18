@@ -1,0 +1,33 @@
+{
+    "Label": "Count",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 1.0,
+            "Sum": 25.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T19:24:00+03:00",
+            "Average": 1.0,
+            "Sum": 50.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:04:00+03:00",
+            "Average": 1.0,
+            "Sum": 1.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 1.0,
+            "Sum": 375.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        }
+    ]
+}

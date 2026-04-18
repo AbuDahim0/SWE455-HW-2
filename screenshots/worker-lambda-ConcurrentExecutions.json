@@ -1,0 +1,40 @@
+{
+    "Label": "ConcurrentExecutions",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T20:02:00+03:00",
+            "Average": 5.45,
+            "Sum": 109.0,
+            "Maximum": 10.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:05:00+03:00",
+            "Average": 5.5,
+            "Sum": 55.0,
+            "Maximum": 10.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 3.6666666666666665,
+            "Sum": 11.0,
+            "Maximum": 4.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T19:23:00+03:00",
+            "Average": 5.230769230769231,
+            "Sum": 68.0,
+            "Maximum": 10.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 7.296296296296297,
+            "Sum": 197.0,
+            "Maximum": 10.0,
+            "Unit": "Count"
+        }
+    ]
+}

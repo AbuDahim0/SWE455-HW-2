@@ -1,0 +1,33 @@
+{
+    "Label": "Latency",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T19:24:00+03:00",
+            "Average": 151.16,
+            "Sum": 7558.0,
+            "Maximum": 1090.0,
+            "Unit": "Milliseconds"
+        },
+        {
+            "Timestamp": "2026-04-18T20:04:00+03:00",
+            "Average": 110.0,
+            "Sum": 110.0,
+            "Maximum": 110.0,
+            "Unit": "Milliseconds"
+        },
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 71.16,
+            "Sum": 1779.0,
+            "Maximum": 177.0,
+            "Unit": "Milliseconds"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 44.68266666666667,
+            "Sum": 16756.0,
+            "Maximum": 1401.0,
+            "Unit": "Milliseconds"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "Label": "IntegrationLatency",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-04-18T19:24:00+03:00",
+            "Average": 148.4,
+            "Sum": 7420.0,
+            "Maximum": 1086.0,
+            "Unit": "Milliseconds"
+        },
+        {
+            "Timestamp": "2026-04-18T20:04:00+03:00",
+            "Average": 107.0,
+            "Sum": 107.0,
+            "Maximum": 107.0,
+            "Unit": "Milliseconds"
+        },
+        {
+            "Timestamp": "2026-04-18T20:06:00+03:00",
+            "Average": 68.44,
+            "Sum": 1711.0,
+            "Maximum": 174.0,
+            "Unit": "Milliseconds"
+        },
+        {
+            "Timestamp": "2026-04-18T20:03:00+03:00",
+            "Average": 41.74133333333333,
+            "Sum": 15653.0,
+            "Maximum": 1397.0,
+            "Unit": "Milliseconds"
+        }
+    ]
+}
